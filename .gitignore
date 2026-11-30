@@ -1,0 +1,26 @@
+#build artifacts
+build/
+build-*/
+compile_commands.json
+CMakeUserPresets.json
+
+# CMake artifacts outside build directories
+CMakeCache.txt
+cmake_install.cmake
+CMakeFiles/
+
+# Python tools
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets & logs
+.env
+*.log
+
+# Editor & OS
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
